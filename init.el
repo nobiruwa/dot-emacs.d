@@ -647,7 +647,38 @@ See `expand-file-name'."
   (global-set-key (kbd "M-s <f2> i") 'counsel-info-lookup-symbol)
   (global-set-key (kbd "M-s <f2> u") 'counsel-unicode-char)
   (define-key minibuffer-local-map (kbd "C-r") 'counsel-minibuffer-history)
-  (global-set-key (kbd "C-c f") 'find-file))
+  (global-set-key (kbd "C-c f") 'find-file)
+  ;; 関数を追加
+  (defun counsel-rg-extra (&optional initial-input initial-directory extra-rg-args rg-prompt)
+    "counsel-rgの引数を全て対話的に入力する"
+    (interactive
+     (list
+      ;; initial-input
+      (let ((s (read-from-minibuffer
+                "Initial input: ")))
+        (unless (string-empty-p s) s))
+      ;; initial-directory
+      (let ((s (completing-read
+          "Initial directory: "
+          #'read-file-name-internal
+          #'file-directory-p
+          nil)))
+        (unless (string-empty-p s) s))
+      ;; extra-rg-args
+      (let ((s (read-from-minibuffer
+                "Extra rg args: "
+                "--no-ignore")))
+        (unless (string-empty-p s) s))
+      ;; rg-prompt
+      (let ((s (read-from-minibuffer
+                "RG prompt: ")))
+        (unless (string-empty-p s) s))))
+    (counsel-rg initial-input initial-directory extra-rg-args rg-prompt))
+
+  (defun counsel-rg-no-ignore (&optional initial-input initial-directory)
+    "counsel-rgを--no-ignoreオプション付きで実行する"
+    (interactive)
+    (counsel-rg initial-input initial-directory "--no-ignore" nil)))
 
 ;;;;;;;;
 ;; eglot
