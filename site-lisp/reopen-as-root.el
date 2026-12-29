@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (provide 'reopen-as-root)
 
 (defun file-other-p (filename)

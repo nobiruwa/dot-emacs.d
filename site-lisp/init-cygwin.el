@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; path
 (setq exec-path
       (append

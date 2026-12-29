@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; java-mode-indent-annotations.el --- Indentation for Java 5 annotations.
 
 ;; Copyright (C) 2006 by Suraj Acharya

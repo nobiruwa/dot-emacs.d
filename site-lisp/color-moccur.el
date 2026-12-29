@@ -1,5 +1,6 @@
+;; -*- Mode: Emacs-Lisp; lexical-binding: t; -*-
+
 ;;; color-moccur.el ---  multi-buffer occur (grep) mode
-;; -*- Mode: Emacs-Lisp -*-
 
 ;; $Id: color-moccur.el,v 2.73 2010-07-23 23:52:29 Akihisa Exp $
 

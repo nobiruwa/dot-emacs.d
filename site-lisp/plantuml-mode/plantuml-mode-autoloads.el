@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; plantuml-mode-autoloads.el --- automatically extracted autoloads
 ;;
 ;;; Code:

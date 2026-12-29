@@ -1,4 +1,6 @@
-;;; plantuml-mode.el --- A major mode for plantuml-language. -*- lexical-binding: t -*-
+;; -*- lexical-binding: t -*-
+
+;;; plantuml-mode.el --- A major mode for plantuml-language.
 
 ;; Author: ein
 ;; Maintainer: ein

@@ -1,4 +1,5 @@
-;;;
+;;;  -*- lexical-binding: t; -*-
+
 ;; custom-set-*
 ;;;
 (custom-set-variables
@@ -19,8 +20,9 @@
                      purescript-mode restclient rust-mode
                      shakespeare-mode slime solarized-theme swiper
                      tidal treemacs typescript-mode undo-tree vue-mode
-                     web-mode wgrep xclip yaml-mode yasnippet
-                     yasnippet-classic-snippets yasnippet-snippets))
+                     web-mode wgrep xclip xterm-color yaml-mode
+                     yasnippet yasnippet-classic-snippets
+                     yasnippet-snippets))
  '(safe-local-variable-values
    '((eval setq-local lsp-pyright-venv-path (expand-file-name "~/.venvs")))))
 

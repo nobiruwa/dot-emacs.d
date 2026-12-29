@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;;; init.el --- my Emacs settings
 ;;; Commentary:
 ;;;  My Emacs settings.

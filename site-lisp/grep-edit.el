@@ -1,5 +1,6 @@
+;; -*- Mode: Emacs-Lisp; lexical-binding: t; -*-
+
 ;;; grep-edit --- edit grep buffer and apply the changes to files
-;; -*- Mode: Emacs-Lisp -*-
 
 ;;  $Id: grep-edit.el,v 2.12 2010-07-22 13:31:26 Akihisa Exp $
 

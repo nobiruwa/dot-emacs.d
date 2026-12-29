@@ -1,4 +1,4 @@
-;; -*- Mode: Emacs-Lisp -*-
+;; -*- Mode: Emacs-Lisp; lexical-binding: t; -*-
 
 ;;  $Id: color-grep.el,v 2.9 2007/11/04 13:37:16 akihisa Exp $
 

@@ -1,5 +1,6 @@
+;; -*- Mode: Emacs-Lisp; lexical-binding: t; -*-
+
 ;;; moccur-edit.el --- apply replaces to multiple files
-;; -*- Mode: Emacs-Lisp -*-
 
 ;;  $Id: moccur-edit.el,v 2.16 2008/08/01 09:32:18 akihisa Exp $
 
